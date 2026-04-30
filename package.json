@@ -1,0 +1,28 @@
+{
+  "name": "blodtrycksjournal",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "worker:dev": "wrangler dev --local",
+    "worker:deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute blodtrycksjournal --local --file=worker/schema.sql",
+    "db:init:remote": "wrangler d1 execute blodtrycksjournal --remote --file=worker/schema.sql"
+  },
+  "dependencies": {
+    "lucide-react": "^0.474.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.1",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.0.7",
+    "wrangler": "^3.114.4"
+  }
+}

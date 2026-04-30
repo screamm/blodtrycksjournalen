@@ -1,0 +1,6 @@
+services:
+  blodtrycksjournal:
+    build: .
+    ports:
+      - "5179:5179"
+    restart: unless-stopped

@@ -1,0 +1,16 @@
+# Miljövariabler (innehåller hemligheter)
+.env.local
+.env
+
+# Beroenden
+node_modules/
+
+# Byggoutput
+dist/
+
+# Cloudflare / Wrangler lokala filer
+.wrangler/
+
+# Systemfiler
+.DS_Store
+Thumbs.db
